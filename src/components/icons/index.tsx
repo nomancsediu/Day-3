@@ -502,6 +502,15 @@ export function WindowsIcon({ size = 22, ...props }: IconProps) {
   )
 }
 
+export function SubscribeIcon({ size = 22, ...props }: IconProps) {
+  return (
+    <Base size={size} {...props}>
+      <rect x="3" y="6" width="18" height="12" rx="3" fill="#fff" />
+      <path d="M10 9.5v5l4.5-2.5L10 9.5z" fill="#ff0000" />
+    </Base>
+  )
+}
+
 export type IconKey =
   | 'python'
   | 'vscode'
@@ -543,6 +552,7 @@ export type IconKey =
   | 'fire'
   | 'cart'
   | 'windows'
+  | 'subscribe'
 
 const ICONS: Record<IconKey, (p: IconProps) => ReactElement> = {
   python: PythonIcon,
@@ -585,6 +595,7 @@ const ICONS: Record<IconKey, (p: IconProps) => ReactElement> = {
   fire: FireIcon,
   cart: CartIcon,
   windows: WindowsIcon,
+  subscribe: SubscribeIcon,
 }
 
 export function Icon({ name, size = 28, className }: { name: IconKey; size?: number; className?: string }) {

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type TouchEvent } from 'react'
-import { SLIDES } from './components/Slides'
+import { SLIDES_OOP as SLIDES } from './components/SlidesOOP'
 import './App.css'
 
 export default function App() {
