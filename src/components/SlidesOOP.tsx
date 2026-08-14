@@ -73,37 +73,6 @@ function BrandHighlight({ delay = 0.4 }: { delay?: number }) {
   )
 }
 
-function HeadingSlide({
-  step,
-  title,
-  page,
-}: {
-  step: string
-  title: string
-  page: string
-}) {
-  const seed = 500 + Number.parseInt(step, 10)
-
-  return (
-    <section className="slide">
-      <div className="slide-inner slide-inner--topic">
-        <RoughBox
-          fill="#111827"
-          stroke="#5eead4"
-          strokeWidth={2.6}
-          padding="1.75rem 2.4rem"
-          className="topic-header"
-          seed={seed}
-        >
-          <p className="topic-step">{step}</p>
-          <h1 className="topic-title">{title}</h1>
-        </RoughBox>
-        <PageNum n={page} />
-      </div>
-    </section>
-  )
-}
-
 export function SlideOOP01() {
   return (
     <section className="slide slide--hero-plain">
